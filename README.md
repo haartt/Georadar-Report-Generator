@@ -20,8 +20,7 @@
 ## Italiano
 
 ### Cosa fa
-Georadar Report Generator trasforma i dati esportati da **IDS u-NEXT** (georadar Opera Duo) in una relazione
-tecnica completa per indagini di ricerca sottoservizi. Sostituisce il passaggio manuale
+Georadar Report Generator trasforma i dati esportati da **IDS u-NEXT** (georadar Opera Duo) in una relazione tecnica completa per indagini di ricerca sottoservizi. Sostituisce il passaggio manuale
 u-NEXT → CAD → editor di testo.
 
 La relazione comprende:
